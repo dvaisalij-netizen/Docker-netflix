@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Netflix Clone</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background-color:#000;
+      color:white;
+    }
+
+    .hero{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4');
+      background-size:cover;
+      background-position:center;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 50px;
+    }
+
+    .logo{
+      color:#e50914;
+      font-size:40px;
+      font-weight:bold;
+    }
+
+    .signin-btn{
+      background:#e50914;
+      color:white;
+      border:none;
+      padding:10px 20px;
+      border-radius:5px;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    .hero-content{
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      height:80vh;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:60px;
+      max-width:800px;
+      margin-bottom:20px;
+    }
+
+    .hero-content h3{
+      font-size:28px;
+      margin-bottom:20px;
+      font-weight:normal;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      margin-bottom:20px;
+    }
+
+    .email-form{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+
+    .email-form input{
+      padding:15px;
+      width:350px;
+      border:none;
+      outline:none;
+      font-size:16px;
+    }
+
+    .email-form button{
+      padding:15px 25px;
+      background:#e50914;
+      color:white;
+      border:none;
+      cursor:pointer;
+      font-size:18px;
+      font-weight:bold;
+    }
+
+    .movies{
+      padding:50px;
+    }
+
+    .movies h2{
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .movie-row{
+      display:flex;
+      gap:20px;
+      overflow-x:auto;
+    }
+
+    .movie-card{
+      min-width:250px;
+      transition:0.3s;
+    }
+
+    .movie-card img{
+      width:100%;
+      border-radius:10px;
+    }
+
+    .movie-card:hover{
+      transform:scale(1.08);
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      color:gray;
+    }
+
+    ::-webkit-scrollbar{
+      height:8px;
+    }
+
+    ::-webkit-scrollbar-thumb{
+      background:#e50914;
+      border-radius:10px;
+    }
+
+    @media(max-width:768px){
+
+      .hero-content h1{
+        font-size:40px;
+      }
+
+      .hero-content h3{
+        font-size:22px;
+      }
+
+      .email-form input{
+        width:100%;
+      }
+
+      nav{
+        padding:20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+
+    <nav>
+      <div class="logo">NETFLIX</div>
+
+      <button class="signin-btn">Sign In</button>
+    </nav>
+
+    <div class="hero-content">
+
+      <h1>Unlimited movies, TV shows and more</h1>
+
+      <h3>Watch anywhere. Cancel anytime.</h3>
+
+      <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+      <div class="email-form">
+        <input type="email" placeholder="Enter your email">
+        <button>Get Started ></button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="movies">
+
+    <h2>Trending Now</h2>
+
+    <div class="movie-row">
+
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba" alt="">
+      </div>
+
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c" alt="">
+      </div>
+
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6" alt="">
+      </div>
+
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1" alt="">
+      </div>
+
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26" alt="">
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>Netflix Clone © 2026</p>
+  </footer>
+
+</body>
+</html>

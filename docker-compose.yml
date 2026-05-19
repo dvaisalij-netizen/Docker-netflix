@@ -1,0 +1,12 @@
+version: '3'
+
+services:
+
+  netflix:
+
+    build: .
+
+    container_name: netflix-container
+
+    ports:
+      - "80:80"

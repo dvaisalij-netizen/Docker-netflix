@@ -1,0 +1,174 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background-color:#000;
+  color:white;
+}
+
+/* HERO SECTION */
+
+.hero{
+  height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4');
+  background-size:cover;
+  background-position:center;
+}
+
+/* NAVBAR */
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+}
+
+.logo{
+  color:#e50914;
+  font-size:40px;
+  font-weight:bold;
+}
+
+.signin-btn{
+  background:#e50914;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:5px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+/* HERO CONTENT */
+
+.hero-content{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  height:80vh;
+  padding:20px;
+}
+
+.hero-content h1{
+  font-size:60px;
+  max-width:800px;
+  margin-bottom:20px;
+}
+
+.hero-content h3{
+  font-size:28px;
+  margin-bottom:20px;
+  font-weight:normal;
+}
+
+.hero-content p{
+  font-size:20px;
+  margin-bottom:20px;
+}
+
+/* EMAIL FORM */
+
+.email-form{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.email-form input{
+  padding:15px;
+  width:350px;
+  border:none;
+  outline:none;
+  font-size:16px;
+}
+
+.email-form button{
+  padding:15px 25px;
+  background:#e50914;
+  color:white;
+  border:none;
+  cursor:pointer;
+  font-size:18px;
+  font-weight:bold;
+}
+
+/* MOVIES SECTION */
+
+.movies{
+  padding:50px;
+}
+
+.movies h2{
+  margin-bottom:20px;
+  font-size:32px;
+}
+
+.movie-row{
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+}
+
+.movie-card{
+  min-width:250px;
+  transition:0.3s;
+}
+
+.movie-card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.movie-card:hover{
+  transform:scale(1.08);
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:gray;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+  height:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#e50914;
+  border-radius:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .hero-content h1{
+    font-size:40px;
+  }
+
+  .hero-content h3{
+    font-size:22px;
+  }
+
+  .email-form input{
+    width:100%;
+  }
+
+  nav{
+    padding:20px;
+  }
+}
